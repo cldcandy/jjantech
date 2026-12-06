@@ -570,3 +570,9 @@ footer p {
   .article-header h1 { font-size: 21px; }
   .article-item { padding: 18px 20px; }
 }
+
+/* ads-hidden */
+/* 애드센스 승인 전까지 빈 광고 박스 숨김. 광고 코드를 넣을 때 이 규칙을 지우세요. */
+.ad-area { display: none; }
+.footer-links { margin-top: 8px; }
+.footer-links a { color: inherit; text-decoration: underline; }
